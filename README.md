@@ -13,10 +13,10 @@
 <!-- Profile Views & Social Badges -->
 <p>
   <img src="https://komarev.com/ghpvc/?username=sabyasachi-parida&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
-  <a href="https://linkedin.com/in/sabyasachi-parida" target="_blank">
+  <a href="https://www.linkedin.com/in/sabyasachi-parida-954888288/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://auth.geeksforgeeks.org/user/sabyasachipkn1x" target="_blank">
+  <a href="https://www.geeksforgeeks.org/profile/sabyasachipkn1x" target="_blank">
     <img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks" />
   </a>
   <a href="https://leetcode.com/u/sabyasachipkn1x" target="_blank">
@@ -112,5 +112,12 @@
     <img src="https://github-profile-trophy.vercel.app/?username=sabyasachi-parida&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies" />
   </a>
 </p>
+
+<!-- Contribution Snake -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sabyasachi-parida/sabyasachi-parida/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sabyasachi-parida/sabyasachi-parida/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/sabyasachi-parida/sabyasachi-parida/output/github-contribution-grid-snake.svg" />
+</picture>
 
 </div>

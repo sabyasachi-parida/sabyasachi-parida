@@ -103,7 +103,7 @@
 
 <!-- Contribution Activity / Commit Graph -->
 <p>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sabyasachi-parida&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Activity Graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=sabyasachi-parida&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Activity Graph" />
 </p>
 
 <!-- GitHub Trophies -->
